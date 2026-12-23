@@ -1,0 +1,2 @@
+# Optional. Only the PyG cache exporter uses this.
+torch-geometric>=2.5,<3
